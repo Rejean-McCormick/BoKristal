@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bokristal/demo/manifest.schema.json",
+  "title": "BoKristal demo manifest",
+  "type": "object", "additionalProperties": false,
+  "required": ["format", "id", "title", "edition", "publisher", "license", "description", "distribution_mode", "record_count", "records_sha256", "review_notice", "logical_commitment", "kristal_reference"],
+  "properties": {
+    "format": {"const": "bokristal.exchange/demo-1"},
+    "id": {"type": "string"}, "title": {"type": "string"}, "edition": {"type": "string"},
+    "publisher": {"type": "string"}, "license": {"type": "string"},
+    "description": {"type": "string"}, "distribution_mode": {"type": "string"},
+    "record_count": {"type": "integer", "minimum": 0},
+    "records_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "review_notice": {"type": "string"},
+    "logical_commitment": {"type": "null"},
+    "kristal_reference": {"type": ["string", "null"]}
+  }
+}

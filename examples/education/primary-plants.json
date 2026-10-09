@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "id": "demo.school.plants", "title": "Plantes — démonstration primaire",
+    "edition": "0.1", "publisher": "BoKristal (données fictives de démonstration)",
+    "license": "CC0-1.0 (exemple rédigé pour ce prototype)",
+    "description": "Petit jeu de données illustratif; aucune certification pédagogique.",
+    "distribution_mode": "public"
+  },
+  "records": [
+    {"id":"demo.plant.001", "subject":"concept:photosynthesis", "predicate":"explains", "object":"concept:light", "text":"La photosynthèse permet à certaines plantes d'utiliser l'énergie lumineuse pour fabriquer des sucres.","sources":["manual:demonstration"],"license":"CC0-1.0","review":{"status":"unreviewed","reviewer":null},"uncertainty":"low"},
+    {"id":"demo.plant.002", "subject":"concept:roots", "predicate":"function", "object":"concept:water", "text":"Les racines de nombreuses plantes absorbent l'eau et des éléments minéraux du sol.","sources":["manual:demonstration"],"license":"CC0-1.0","review":{"status":"unreviewed","reviewer":null},"uncertainty":"low"}
+  ]
+}

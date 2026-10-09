@@ -1,0 +1,13 @@
+# Intentionally no network-exposed query server: reference is unauthenticated.
+services:
+  cli:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    read_only: true
+    security_opt: ["no-new-privileges:true"]
+    network_mode: none
+    volumes:
+      - ../examples:/app/examples:ro
+      - ./output:/output
+    command: ["bok", "build", "/app/examples/education/primary-plants.json", "/output/school.bkz"]

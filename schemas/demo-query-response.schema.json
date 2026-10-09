@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bokristal/demo/query-response.schema.json",
+  "type": "object", "required": ["protocol", "status", "coverage", "results", "truncated", "limits", "notice"],
+  "properties": {
+    "protocol": {"const": "bokristal.demo-query/1"},
+    "status": {"enum": ["complete", "partial", "error"]},
+    "coverage": {"type": "object", "required": ["available", "missing"], "properties": {
+      "available": {"type": "array", "items": {"type": "object"}},
+      "missing": {"type": "array", "items": {"type": "object"}}}},
+    "results": {"type": "array", "items": {"type": "object", "required": ["pack", "record"]}},
+    "truncated": {"type": "boolean"}, "limits": {"type": "object"}, "notice": {"type": "string"}
+  }
+}

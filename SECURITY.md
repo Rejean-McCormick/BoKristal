@@ -1,0 +1,3 @@
+# Politique sécurité — prototype non audité
+
+Ce repo comprend une démo locale: **ne pas lui confier de secrets de production, ne pas exposer `bok serve` au réseau et ne pas utiliser `bok keygen` comme gestionnaire de clés de publication production**. Signer avec une clé privée hors ligne aide à démontrer l'authenticité si le destinataire reçoit la clé publique fiable hors bande; aucune gestion de confiance, révocation ou contrôle enterprise n'est fournie. Les bugs de confidentialité et d'intégrité sont prioritaires. Avant tout déploiement commercial avec données confidentielles, mener revues de menace, pentests, implémentation crypto éprouvée, key lifecycle et conformité mobile OWASP MASVS.

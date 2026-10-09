@@ -1,0 +1,9 @@
+variant,component,spec,min_qty,unit_cost_CAD_low_assumption,unit_cost_CAD_high_assumption,qualification
+BookStick,USB flash or SSD,64-512GB USB-C,1,20,120,verify endurance and phone compatibility
+BookDock-Lite,Compute+carrier,CM5 or equivalent SBC 4-8GB,1,70,180,verify OS and SSD boot
+BookDock-Lite,NVMe SSD,256GB-1TB,1,35,105,verify power and thermals
+BookDock-Lite,case cooler PSU cabling,replaceable safe PSU,1,55,165,electrical safety certification
+BookDock-Pro,Mini PC,low-power x86 16-32GB,1,250,650,verify TPM and OS patches
+BookDock-Pro,NVMe SSD,1-4TB,1,90,250,verify endurance
+RVV-BookNode,BPI-F3,SpacemiT K1 8-16GB,1,100,250,measure RVV performance and Linux support
+RVV-BookNode,SSD PSU cooling case,PCIe2.1 compatible,1,80,170,verify M.2 boot and thermal

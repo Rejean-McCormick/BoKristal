@@ -1,0 +1,20 @@
+{
+  "project": "BoKristal — Book-Kristal",
+  "snapshot_date": "2026-10-09",
+  "version": "0.1.0",
+  "status": "proposal_plus_executable_demo",
+  "implemented": [
+    "demo_deterministic_book_pack_zip", "demo_integrity_sha256", "demo_readable_jsonl",
+    "demo_local_multi_pack_search", "demo_partial_coverage_on_missing_pack",
+    "demo_sqlite_fts5_rebuild", "demo_detached_ed25519_signature",
+    "local_only_http_api", "local_html_reader_ui", "automated_tests", "github_actions_ci"
+  ],
+  "proposed_not_implemented": [
+    "kristal_v6_canonical_adapter", "kristal_v9_v10_qualified_federation", "kqp_v8_conformance",
+    "production_book_exchange", "native_rust_reader_core", "android_app", "ios_app", "desktop_app",
+    "production_crypto_and_kms", "biometric_or_device_binding", "hardware_geofence_policy",
+    "publication_review_workbench", "enterprise_acls", "cloud_store_bookhub",
+    "production_rvv_kernels", "physical_devices", "medical_quality_certification"
+  ],
+  "security_notice": "Prototype must not be used for private enterprise, medical or other high-stakes production content."
+}

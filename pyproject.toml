@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bokristal-reference"
+version = "0.1.0"
+description = "BoKristal experimental offline inspectable Book-Kristal distribution reference"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+readme = "README.md"
+authors = [{name = "BoKristal project — proposed reference"}]
+
+[project.optional-dependencies]
+security = ["cryptography>=42"]
+test = ["pytest>=8", "jsonschema>=4", "cryptography>=42"]
+
+[project.scripts]
+bok = "bokristal.cli:main"
+
+[tool.setuptools]
+packages = ["bokristal"]
+
+[tool.setuptools.package-data]
+bokristal = ["ui.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

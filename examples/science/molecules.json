@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "id": "demo.science.molecules", "title": "Molécules — démonstration",
+    "edition": "0.1", "publisher": "BoKristal (démonstration)",
+    "license": "CC0-1.0 (exemple rédigé pour ce prototype)",
+    "description": "Projection technique illustrant la composition de deux packs.",
+    "distribution_mode": "public"
+  },
+  "records": [
+    {"id":"demo.mol.001", "subject":"molecule:water", "predicate":"formula", "object":null, "text":"La formule brute de l'eau est H2O.","sources":["manual:demonstration"],"license":"CC0-1.0","review":{"status":"unreviewed","reviewer":null},"uncertainty":"low"},
+    {"id":"demo.mol.002", "subject":"concept:photosynthesis", "predicate":"involves", "object":"molecule:water", "text":"L'eau intervient dans la photosynthèse.","sources":["manual:demonstration"],"license":"CC0-1.0","review":{"status":"unreviewed","reviewer":null},"uncertainty":"low"}
+  ]
+}
