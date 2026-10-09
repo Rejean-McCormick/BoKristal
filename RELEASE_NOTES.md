@@ -19,3 +19,7 @@
 ## Règle de compatibilité
 
 `bokristal.exchange/demo-1` est un format d'exploration NON STABLE et indépendant des engagements logiques du standard. Migration doit repartir des états canoniques qualifiés et des sources approuvées.
+
+## Addendum commercial — 2026-10-09
+
+- Ajout d'une grille indicative chiffrée des coûts et prix de vente (`docs/07-business/04-couts-et-prix-de-vente.md`), avec contribution, points morts et références matérielles. Les chiffres restent des hypothèses, pas des devis ni des tarifs commercialisés.

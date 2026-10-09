@@ -51,6 +51,7 @@ Référence produit + démo fonctionnelle. Les dossiers `apps/`, `sdk/`, `infra/
 - [`docs/07-business/01-business-model.md`](docs/07-business/01-business-model.md)
 - [`docs/07-business/02-market-experiments.md`](docs/07-business/02-market-experiments.md)
 - [`docs/07-business/03-financial-scenarios.md`](docs/07-business/03-financial-scenarios.md)
+- [`docs/07-business/04-couts-et-prix-de-vente.md`](docs/07-business/04-couts-et-prix-de-vente.md)
 
 ## `docs/08-quality/`
 

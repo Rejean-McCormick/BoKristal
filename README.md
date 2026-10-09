@@ -79,4 +79,6 @@ PYTHONPATH=. python -m bokristal.cli verify-signature /tmp/plantes.bkz /tmp/plan
 **P2** : édition entreprise chiffrée avec attestation de périphérique + administration + conformité.  
 **P3** : graphes scientifiques massifs, boutiques et réseau Kristall distribué.
 
+Voir aussi [coûts et prix de vente — version chiffrée](docs/07-business/04-couts-et-prix-de-vente.md).
+
 Tous les prix et performances dans les documents sont des **hypothèses de conception** jusqu'à BOM sourcée, prototype et mesures.
