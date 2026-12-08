@@ -11,3 +11,5 @@ build/
 !examples/**/*.sqlite
 *.pem
 *.key
+ZmartZnap.pyw
+GitSink.bat
